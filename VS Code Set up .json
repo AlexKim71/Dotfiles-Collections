@@ -1,317 +1,401 @@
-
 {
-	"animations.Install-Method": "Custom CSS and JS",
-	"code-runner.runInTerminal": true,
-	"terminal.integrated.cursorBlinking": true,
-	"apc.imports": [
-		"file://${userHome}/.var/app/com.visualstudio.code/data/vscode/extensions/brandonkirbyson.vscode-animations-2.0.7/dist/updateHandler.js"
-	],
-	"window.titleBarStyle": "custom",
-	"terminal.integrated.lineHeight": 1,
-	"terminal.integrated.profiles.linux": {
-		"sh": {
-			"path": "/bin/sh"
-		}
-	},
-	"terminal.integrated.defaultProfile.linux": "bash",
+  "animations.Install-Method": "Custom CSS and JS",
+  "code-runner.runInTerminal": false,
+  "code-runner.saveFileBeforeRun": true,
+  "terminal.integrated.cursorBlinking": true,
+  "apc.imports": [
+    "file://${userHome}/.var/app/com.visualstudio.code/data/vscode/extensions/brandonkirbyson.vscode-animations-2.0.7/dist/updateHandler.js"
+  ],
+  "window.titleBarStyle": "custom",
+  "terminal.integrated.lineHeight": 1,
+  "terminal.integrated.profiles.linux": {
+    "sh": {
+      "path": "/bin/sh"
+    }
+  },
+  "terminal.integrated.defaultProfile.linux": "bash",
 
-	"terminal.integrated.cursorWidth": 0.5,
-	"files.autoSave": "afterDelay",
-	"liveServer.settings.donotShowInfoMsg": true,
-	"workbench.editorAssociations": {
-		"*.exe": "default",
-		"*.bin": "default"
-	},
-	// Мой страрый setting up VS code
+  "terminal.integrated.cursorWidth": 0.5,
+  "files.autoSave": "afterDelay",
+  "liveServer.settings.donotShowInfoMsg": true,
+  "workbench.editorAssociations": {
+    "*.exe": "default",
+    "*.bin": "default"
+  },
+  // Мой страрый setting up VS code
 
-	// Основные настройки редактора
-	"window.openFilesInNewWindow": "off",
-	"editor.tabSize": 2,
-	"editor.folding": false,
-	"editor.insertSpaces": false,
-	"editor.smoothScrolling": true,
-	"editor.minimap.enabled": true,
-	"editor.detectIndentation": true,
-	"editor.suggestSelection": "first",
-	"editor.multiCursorModifier": "ctrlCmd",
+  // Основные настройки редактора
+  "window.openFilesInNewWindow": "off",
+  "editor.smoothScrolling": true,
+  "editor.minimap.enabled": true,
+  "editor.detectIndentation": true,
+  "editor.suggestSelection": "first",
+  "editor.multiCursorModifier": "ctrlCmd",
 
-	// Настройки переноса слов
-	"editor.wordWrap": "bounded",
-	"editor.wrappingIndent": "same",
-	"editor.wordWrapColumn": 200,
+  // Настройки переноса слов
+  "editor.wordWrap": "bounded",
+  "editor.wrappingIndent": "same",
+  "editor.wordWrapColumn": 200,
 
-	// Прокрутка за пределы последней строки
-	"editor.scrollBeyondLastLine": true,
+  // Прокрутка за пределы последней строки
+  "editor.scrollBeyondLastLine": true,
 
-	// Связанные редактирования тегов
-	"editor.linkedEditing": true,
+  // Связанные редактирования тегов
+  "editor.linkedEditing": true,
 
-	// Автоматическое закрытие тегов
-	"html.autoClosingTags": true,
-	"javascript.autoClosingTags": true,
-	"typescript.autoClosingTags": true,
+  // Автоматическое закрытие тегов
+  "html.autoClosingTags": true,
+  "javascript.autoClosingTags": true,
+  "typescript.autoClosingTags": true,
 
-	// Отображение символов
-	"editor.renderControlCharacters": false,
+  // Отображение символов
+  "editor.renderControlCharacters": false,
 
-	// Подсветка неоднозначных символов
-	"editor.unicodeHighlight.ambiguousCharacters": false,
+  // Подсветка неоднозначных символов
+  "editor.unicodeHighlight.ambiguousCharacters": false,
 
-	// Быстрые подсказки
-	"html.completion.attributeDefaultValue": "singlequotes",
+  // Быстрые подсказки
+  "html.completion.attributeDefaultValue": "singlequotes",
 
-	// Внешний вид
-	"editor.bracketPairColorization.enabled": false,
-	"editor.glyphMargin": false,
-	"editor.scrollbar.horizontal": "hidden",
-	"editor.scrollbar.vertical": "hidden",
-	"window.density.editorTabHeight": "compact",
-	"editor.accessibilitySupport": "off",
-	"symbols.hidesExplorerArrows": false,
-	"workbench.layoutControl.enabled": false,
-	"workbench.editor.editorActionsLocation": "hidden",
-	"workbench.editor.empty.hint": "hidden",
+  // Внешний вид
+  "editor.bracketPairColorization.enabled": false,
+  "editor.glyphMargin": false,
+  "editor.scrollbar.horizontal": "hidden",
+  "editor.scrollbar.vertical": "hidden",
+  "window.density.editorTabHeight": "compact",
+  "editor.accessibilitySupport": "off",
+  "symbols.hidesExplorerArrows": false,
+  "workbench.layoutControl.enabled": false,
+  "workbench.editor.editorActionsLocation": "hidden",
+  "workbench.editor.empty.hint": "hidden",
 
-	// Настройки курсора
-	"editor.cursorBlinking": "expand",
-	"editor.cursorStyle": "line-thin",
-	"editor.cursorSmoothCaretAnimation": "explicit",
+  // Настройки курсора
+  "editor.cursorBlinking": "expand",
+  "editor.cursorStyle": "line-thin",
+  "editor.cursorSmoothCaretAnimation": "explicit",
 
-	// Настройки шрифта
-	"editor.fontSize": 17,
-	"editor.lineHeight": 32,
-	"editor.fontWeight": "400",
-	"editor.fontFamily": "'monofur', 'MonoLisa', 'Comic Neue', 'Indie Flower', 'ProggyCleanTT', 'Unifont CSUR', 'Ubuntu Mono', 'PT Mono', 'PragmataPro', 'Oxygen Mono', 'M+ 1mn', 'Monaco', 'Luculent', 'Menlo', 'Input Mono Compressed', 'Inconsolata', 'DinaRemaster', 'Hermit', 'Hack', 'Generic Mono II', 'Edlo', 'Droid Sans Mono', 'DejaVu Sans Mono', 'Crystal', 'Iosevka', 'Cousine', 'Courier New', 'Consolas', 'Anonymous Pro', 'Andale Mono', 'Akkurat-Mono', 'Ricty Diminished', 'Acme', 'Monaspace Radon', 'SF Pro Text', 'Source-Code-Pro', 'JetBrains Mono', 'Unifont', 'NK57 Monospace', 'Fira Code', 'Gluten', 'Neucha', 'Maple Mono', 'Cascadia Code', 'IBM Plex Mono', 'Geist Mono', 'Fira Code iScript', 'DejaVu Sans Mono', 'Sarala', 'monospace', 'Aikuura Mono', 'Archie-Mono', 'Cirrusbia', 'Couline', 'David-Sans-Meno', 'Mesio', 'Miglius tran', 'Oorgan-Mono', 'Input Mono', 'Input Mono Condensed', 'Input Mono Narrow', 'Monaco'",
+  // Настройки шрифта
+  "editor.fontSize": 18,
+  "editor.lineHeight": 32,
+  "editor.fontWeight": "400",
+  "editor.fontFamily": "'Fira Code', 'PragmataPro', 'Iosevka', 'monofur', 'Courier New', 'Monaco', 'MonoLisa', 'Comic Neue', 'Indie Flower', 'ProggyCleanTT', 'Unifont CSUR', 'Ubuntu Mono', 'PT Mono', 'Oxygen Mono', 'M+ 1mn', 'Luculent', 'Menlo', 'Input Mono Compressed', 'Inconsolata', 'DinaRemaster', 'Hermit', 'Hack', 'Generic Mono II', 'Edlo', 'Droid Sans Mono', 'DejaVu Sans Mono', 'Crystal', 'Cousine', 'Consolas', 'Anonymous Pro', 'Andale Mono', 'Akkurat-Mono', 'Ricty Diminished', 'Acme', 'Monaspace Radon', 'SF Pro Text', 'Source-Code-Pro', 'JetBrains Mono', 'Unifont', 'NK57 Monospace', 'Gluten', 'Neucha', 'Maple Mono', 'Cascadia Code', 'IBM Plex Mono', 'Geist Mono', 'Fira Code iScript', 'DejaVu Sans Mono', 'Sarala', 'monospace', 'Aikuura Mono', 'Archie-Mono', 'Cirrusbia', 'Couline', 'David-Sans-Meno', 'Mesio', 'Miglius tran', 'Oorgan-Mono', 'Input Mono', 'Input Mono Condensed', 'Input Mono Narrow', 'Monaco'",
 
-	"editor.fontLigatures": true,
-	"editor.inlayHints.fontFamily": "PragmataPro",
-	"chat.editor.fontFamily": "PragmataPro",
-	"editor.codeLensFontFamily": "PragmataPro",
-	"debug.console.fontFamily": "PragmataPro",
+  "editor.fontLigatures": true,
+  "editor.inlayHints.fontFamily": "PragmataPro",
+  "chat.editor.fontFamily": "PragmataPro",
+  "editor.codeLensFontFamily": "PragmataPro",
+  "debug.console.fontFamily": "PragmataPro",
 
-	// Кастомизация подсветки синтаксиса
-	"editor.tokenColorCustomizations": {
-		"textMateRules": [
-			{
-				"scope": [
-					"comment",
-					"entity.name.type.class",
-					"keyword",
-					"constant",
-					"storage.modifier",
-					"storage.type.class.js"
-				],
-				"settings": {
-					"fontStyle": "italic"
-				}
-			},
-			{
-				"scope": [
-					"invalid",
-					"keyword.operator",
-					"constant.numeric.css",
-					"keyword.other.unit.px.css",
-					"constant.numeric.decimal.js",
-					"constant.numeric.json"
-				],
-				"settings": {
-					"fontStyle": ""
-				}
-			}
-		]
-	},
+// Кастомизация подсветки синтаксиса & размер текст в разделе output
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "scope": [
+          "comment",
+          "entity.name.type.class",
+          "keyword",
+          "constant",
+          "storage.modifier",
+          "storage.type.class.js"
+        ],
+        "settings": {
+          "fontStyle": "italic"
+        }
+      },
+      {
+        "scope": [
+          "invalid",
+          "keyword.operator",
+          "constant.numeric.css",
+          "keyword.other.unit.px.css",
+          "constant.numeric.decimal.js",
+          "constant.numeric.json"
+        ],
+        "settings": {
+          "fontStyle": ""
+        }
+      }
+    ]
+  },
 
-	// Настройки терминала
-	// "terminal.integrated.fontFamily": "PragmataPro Liga",
-	"terminal.integrated.fontSize": 13,
-	"terminal.integrated.cursorStyle": "line",
-	"terminal.integrated.fontFamily": "monospace",
+  // Настройки терминала
+  // "terminal.integrated.fontFamily": "PragmataPro Liga",
+  "terminal.integrated.fontSize": 16,
+  "terminal.integrated.cursorStyle": "line",
+  "terminal.integrated.fontFamily": "monospace",
 
-	// Настройки обозревателя
-	"explorer.confirmDelete": false,
-	"explorer.confirmDragAndDrop": false,
-	"explorer.compactFolders": false,
-	"workbench.editor.tabSizing": "shrink",
-	"workbench.startupEditor": "newUntitledFile",
+  // Настройки обозревателя
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.compactFolders": false,
+  "workbench.editor.tabSizing": "shrink",
+  "workbench.startupEditor": "newUntitledFile",
 
-	// Настройки отладки
-	"debug.toolBarLocation": "hidden",
-	"debug.focusWindowOnBreak": false,
-	"debug.showInlineBreakpointCandidates": false,
-	"debug.showBreakpointsInOverviewRuler": false,
+  // Настройки отладки
+  "debug.toolBarLocation": "hidden",
+  "debug.focusWindowOnBreak": false,
+  "debug.showInlineBreakpointCandidates": false,
+  "debug.showBreakpointsInOverviewRuler": false,
 
-	// Настройки Emmet
-	"emmet.includeLanguages": {
-		"blade": "html",
-		"javascript": "javascriptreact"
-	},
-	"emmet.triggerExpansionOnTab": true,
+  // Настройки Emmet
+  "emmet.includeLanguages": {
+    "blade": "html",
+    "javascript": "javascriptreact"
+  },
+  "emmet.triggerExpansionOnTab": true,
 
-	// Настройки форматирования
-	"prettier.semi": false,
-	"prettier.useTabs": true,
-	"editor.formatOnSave": true,
-	"prettier.singleQuote": true,
-	"prettier.jsxSingleQuote": true,
-	"editor.codeActionsOnSave": {
-		"source.organizeImports": "explicit"
-	},
-	"[prisma]": {
-		"editor.defaultFormatter": "Prisma.prisma"
-	},
-	"editor.defaultFormatter": "esbenp.prettier-vscode",
-	"editor.inlineSuggest.enabled": true,
+  // Настройки форматирования
+  "prettier.semi": false,
+  "prettier.useTabs": true,
+  "editor.formatOnSave": true,
+  "prettier.singleQuote": true,
+  "prettier.jsxSingleQuote": true,
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit"
+  },
+  "[prisma]": {
+    "editor.defaultFormatter": "Prisma.prisma"
+  },
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.inlineSuggest.enabled": true,
 
-	// Настройки для Laravel
-	"[blade]": {
-		"editor.defaultFormatter": "onecentlin.laravel-blade"
-	},
+  // Настройки для Laravel
+  "[blade]": {
+    "editor.defaultFormatter": "onecentlin.laravel-blade"
+  },
 
-	// Настройки для Breadcrumbs
-	"breadcrumbs.icons": false,
-	"breadcrumbs.showKeys": false,
-	"breadcrumbs.showFiles": false,
-	"breadcrumbs.symbolPath": "off",
-	"breadcrumbs.showArrays": false,
-	"breadcrumbs.showEvents": false,
-	"breadcrumbs.showFields": false,
-	"breadcrumbs.showClasses": false,
-	"breadcrumbs.showMethods": false,
-	"breadcrumbs.showBooleans": false,
-	"breadcrumbs.showFunctions": false,
-	"breadcrumbs.showConstants": false,
-	"breadcrumbs.showEnumMembers": false,
-	"breadcrumbs.showConstructors": false,
+  // Настройки для Breadcrumbs
+  "breadcrumbs.icons": false,
+  "breadcrumbs.showKeys": false,
+  "breadcrumbs.showFiles": false,
+  "breadcrumbs.symbolPath": "off",
+  "breadcrumbs.showArrays": false,
+  "breadcrumbs.showEvents": false,
+  "breadcrumbs.showFields": false,
+  "breadcrumbs.showClasses": false,
+  "breadcrumbs.showMethods": false,
+  "breadcrumbs.showBooleans": false,
+  "breadcrumbs.showFunctions": false,
+  "breadcrumbs.showConstants": false,
+  "breadcrumbs.showEnumMembers": false,
+  "breadcrumbs.showConstructors": false,
 
-	// Настройки для JS и TS
-	"javascript.updateImportsOnFileMove.enabled": "always",
-	"typescript.updateImportsOnFileMove.enabled": "always",
-	"typescript.preferences.quoteStyle": "single",
-	"javascript.preferences.quoteStyle": "single",
-	"javascript.format.semicolons": "remove",
-	"typescript.format.semicolons": "remove",
-	"js/ts.implicitProjectConfig.experimentalDecorators": true,
+  // Настройки для JS и TS
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "typescript.preferences.quoteStyle": "single",
+  "javascript.preferences.quoteStyle": "single",
+  "javascript.format.semicolons": "remove",
+  "typescript.format.semicolons": "remove",
+  "js/ts.implicitProjectConfig.experimentalDecorators": true,
 
-	// Настройки проверки орфографии
-	"cSpell.language": "en,ru",
-	"cSpell.enabled": true,
-	"cSpell.enableFiletypes": [
-		"blade",
-		"jsx",
-		"tsx",
-		"ts",
-		"js",
-		"scss",
-		"sass",
-		"vue"
-	],
+  // Настройки проверки орфографии
+  "cSpell.language": "en,ru",
+  "cSpell.enabled": true,
+  "cSpell.enableFiletypes": [
+    "blade",
+    "jsx",
+    "tsx",
+    "ts",
+    "js",
+    "scss",
+    "sass",
+    "vue"
+  ],
 
-	// Разрешенные символы для Unicode Highlight
-	"editor.unicodeHighlight.allowedCharacters": {
-		"а": true,
-		"с": true,
-		"Т": true,
-		"б": true,
-		"е": true,
-		" ": true
-	},
-	"editor.hideCursorInOverviewRuler": true,
-	"git.enableSmartCommit": true,
+  // Разрешенные символы для Unicode Highlight
+  "editor.unicodeHighlight.allowedCharacters": {
+    "а": true,
+    "с": true,
+    "Т": true,
+    "б": true,
+    "е": true,
+    " ": true
+  },
+  "editor.hideCursorInOverviewRuler": true,
+  "git.enableSmartCommit": true,
 
-	// Исключаемые файлы
-	"files.exclude": {
-		"**/.expo": true,
-		"**/.expo-shared": true,
-		"**/.idea": true,
-		"**/.nuxt": true
-	},
+  // Исключаемые файлы
+  "files.exclude": {
+    "/.expo": true,
+    "/.expo-shared": true,
+    "/.idea": true,
+    "/.nuxt": true
+  },
 
-	// Прочие настройки
-	"files.defaultLanguage": "plaintext",
-	"diffEditor.ignoreTrimWhitespace": false,
-	"security.workspace.trust.untrustedFiles": "open",
-	"vsintellicode.modify.editor.suggestSelection": "automaticallyOverrodeDefaultValue",
-	"window.confirmBeforeClose": "keyboardOnly",
-	"git.openRepositoryInParentFolders": "never",
-	"editor.gotoLocation.multipleDefinitions": "goto",
-	"editor.stickyScroll.scrollWithEditor": false,
-	"workbench.tree.enableStickyScroll": false,
-	"editor.stickyScroll.enabled": false,
-	"redhat.telemetry.enabled": false,
-	"github.copilot.editor.enableAutoCompletions": true,
-	"window.commandCenter": false,
-	"workbench.editor.customLabels.patterns": {
-		"**/app/**/[[]*[]]/[[]*[]]/page.tsx": "${dirname(2)}/${dirname(1)}/${dirname}/page.tsx",
-		"**/app/**/[[]*[]]/page.tsx": "${dirname(1)}/${dirname}/page.tsx",
-		"**/app/**/page.tsx": "${dirname}/page.tsx",
-		"**/app/**/[[]*[]]/[[]*[]]/layout.tsx": "${dirname(2)}/${dirname(1)}/${dirname}/layout.tsx",
-		"**/app/**/[[]*[]]/layout.tsx": "${dirname(1)}/${dirname}/layout.tsx",
-		"**/app/**/layout.tsx": "${dirname}/layout.tsx"
-	},
-	"cSpell.userWords": [
-		"clsx",
-		"recaptcha",
-		"sitekey",
-		"testid",
-		"экспереминтерировать"
-	],
-	"workbench.activityBar.location": "top",
-	"markdown.updateLinksOnFileMove.enabled": "always",
-	"javascript.experimental.updateImportsOnPaste": true,
-	"typescript.experimental.updateImportsOnPaste": true,
-	"markdown.experimental.updateLinksOnPaste": true,
-	"cSpell.autoFormatConfigFile": true,
-	"workbench.statusBar.visible": false,
-	"workbench.productIconTheme": "el-vsc-v1-icons",
-	"workbench.iconTheme": "material-icon-theme",
+// Прочие настройки
+  "files.defaultLanguage": "plaintext",
+  "diffEditor.ignoreTrimWhitespace": false,
+  "security.workspace.trust.untrustedFiles": "open",
+  "vsintellicode.modify.editor.suggestSelection": "automaticallyOverrodeDefaultValue",
+  "window.confirmBeforeClose": "keyboardOnly",
+  "git.openRepositoryInParentFolders": "never",
+  "editor.gotoLocation.multipleDefinitions": "goto",
+  "editor.stickyScroll.scrollWithEditor": false,
+  "workbench.tree.enableStickyScroll": false,
+  "editor.stickyScroll.enabled": false,
+  "redhat.telemetry.enabled": false,
+  "github.copilot.editor.enableAutoCompletions": true,
+  "window.commandCenter": false,
+  "workbench.editor.customLabels.patterns": {
+    "/app//[[]*[]]/[[]*[]]/page.tsx": "${dirname(2)}/${dirname(1)}/${dirname}/page.tsx",
+    "/app//[[]*[]]/page.tsx": "${dirname(1)}/${dirname}/page.tsx",
+    "/app//page.tsx": "${dirname}/page.tsx",
+    "/app//[[]*[]]/[[]*[]]/layout.tsx": "${dirname(2)}/${dirname(1)}/${dirname}/layout.tsx",
+    "/app//[[]*[]]/layout.tsx": "${dirname(1)}/${dirname}/layout.tsx",
+    "/app//layout.tsx": "${dirname}/layout.tsx"
+  },
+  "cSpell.userWords": [
+    "clsx",
+    "recaptcha",
+    "sitekey",
+    "testid",
+    "экспереминтерировать"
+  ],
+  "workbench.activityBar.location": "top",
+  "markdown.updateLinksOnFileMove.enabled": "always",
+  "javascript.experimental.updateImportsOnPaste": true,
+  "typescript.experimental.updateImportsOnPaste": true,
+  "markdown.experimental.updateLinksOnPaste": true,
+  "cSpell.autoFormatConfigFile": true,
+  // "workbench.statusBar.visible": false,            включает нижнюю панель в редакторе
+  "workbench.productIconTheme": "el-vsc-v1-icons",
+  "workbench.iconTheme": "material-icon-theme",
 
-	"prettier.tabWidth": 2,
-	"[html]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
-	},
-	"[css]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
-	},
-	"[javascript]": {
-		"editor.defaultFormatter": "esbenp.prettier-vscode"
-	},
-	"terminal.integrated.defaultProfile.windows": "Git Bash",
-	"todohighlight.isEnable": false,
-	"liveServer.settings.host": "127.0.0.1", // Разрешить все подключения
-	"liveServer.settings.port": 5500,
-	"liveServer.settings.useLocalIp": true,
-	"liveServer.settings.ChromeDebuggingAttachment": false,
-	"liveServer.settings.CustomBrowser": "firefox",
-	"fiveServer.ignore": [],
-	"[c]": {
-		"editor.defaultFormatter": "ms-vscode.cpptools"
-	}, // Автоматически использовать локальный IP
-	"files.encoding": "utf8",
-	"files.autoGuessEncoding": true,
-	"hexeditor.columnWidth": 16,
-	"hexeditor.showDecodedText": false,
-	"hexeditor.defaultEndianness": "little",
-	"hexeditor.inspectorType": "aside",
-	"workbench.colorTheme": "Tinacious Design (High Contrast)",
-	"vscode_custom_css.imports": [
-		"file:///home/kim/.vscode/extensions/brandonkirbyson.vscode-animations-2.0.7/dist/updateHandler.js"
-	],
+  "prettier.tabWidth": 2,
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "todohighlight.isEnable": false,
+  "liveServer.settings.host": "127.0.0.1", // Разрешить все подключения
+  "liveServer.settings.port": 5500,
+  "liveServer.settings.useLocalIp": true,
+  "liveServer.settings.ChromeDebuggingAttachment": false,
+  "liveServer.settings.CustomBrowser": "firefox",
+  "fiveServer.ignore": [],
+  "[c]": {
+    "editor.defaultFormatter": "ms-vscode.cpptools"
+  }, // Автоматически использовать локальный IP
+  "files.encoding": "utf8",
+  "files.autoGuessEncoding": true,
+  "hexeditor.columnWidth": 16,
+  "hexeditor.showDecodedText": false,
+  "hexeditor.defaultEndianness": "little",
+  "hexeditor.inspectorType": "aside",
+  "workbench.colorTheme": "Tinacious Design (High Contrast)",
+  "vscode_custom_css.imports": [
+    "file:///home/kim/.vscode/extensions/brandonkirbyson.vscode-animations-2.0.7/dist/updateHandler.js"
+  ],
 
-	"configurations": [
-		{
-			"name": "Linux",
-			"includePath": [
-				"${workspaceFolder}/**",
-				"/usr/include",
-				"/usr/local/include"
-			],
-			"defines": [],
-			"compilerPath": "/usr/bin/gcc",
-			"cStandard": "c17",
-			"cppStandard": "c++17",
-			"intelliSenseMode": "linux-gcc-x64"
-		}
-	],
-	"version": 4,
-	"window.confirmSaveUntitledWorkspace": false
+"configurations": [
+    {
+      "name": "Linux",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "/usr/include",
+        "/usr/local/include"
+      ],
+      "defines": [],
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "c17",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "linux-gcc-x64"
+    }
+  ],
+  "version": 4,
+  "window.confirmSaveUntitledWorkspace": false,
+  "ecsstractor_port.comment_style": "css",
+  "ecsstractor_port.bem_nesting": true,
+  "chat.instructionsFilesLocations": {
+    ".github/instructions": true,
+    "/tmp/postman-http-request-post-response.instructions.md": true,
+    "/tmp/postman-http-request-pre-request.instructions.md": true,
+    "/tmp/postman-collections-pre-request.instructions.md": true,
+    "/tmp/postman-folder-post-response.instructions.md": true,
+    "/tmp/postman-folder-pre-request.instructions.md": true,
+    "/tmp/postman-collections-post-response.instructions.md": true
+  },
+  "code-runner.executorMap": {
+    "cpp": "gnome-terminal -- bash -c 'cd \"$dir\" && g++ \"$fileName\" -o \"$fileNameWithoutExt\" && ./$fileNameWithoutExt; echo; echo \"Нажми ENTER чтобы закрыть\"; read'",
+    "c": "gnome-terminal -- bash -c 'cd \"$dir\" && gcc \"$fileName\" -o \"$fileNameWithoutExt\" && ./$fileNameWithoutExt; echo; echo \"Нажми ENTER чтобы закрыть\"; read'",
+    "python": "gnome-terminal -- bash -c 'cd \"$dir\" && python3 \"$fileName\"; echo; echo \"Нажми ENTER чтобы закрыть\"; read'",
+    "java": "gnome-terminal -- bash -c 'cd \"$dir\" && javac \"$fileName\" && java \"$fileNameWithoutExt\"; echo; echo \"Нажми ENTER чтобы закрыть\"; read'",
+    //"javascript": "node",
+    "javascript": "gnome-terminal -- bash -c 'cd \"$dir\" && /home/aleksandr/.nvm/versions/node/v22.17.1/bin/node \"$fileName\"; echo; echo \"Нажми ENTER чтобы закрыть\"; read'",
+    //"java": "cd $dir && javac $fileName && java $fileNameWithoutExt",
+    //"c": "cd $dir && gcc $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+    "zig": "zig run",
+    //"cpp": "cd $dir && g++ $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+    "objective-c": "cd $dir && gcc -framework Cocoa $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+    "php": "php",
+    //"python": "python -u",
+    "perl": "perl",
+    "perl6": "perl6",
+    "ruby": "ruby",
+    "go": "go run",
+    "lua": "lua",
+    "groovy": "groovy",
+    "powershell": "powershell -ExecutionPolicy ByPass -File",
+    "bat": "cmd /c",
+    "shellscript": "bash",
+    "fsharp": "fsi",
+    "csharp": "scriptcs",
+    "vbscript": "cscript //Nologo",
+    "typescript": "ts-node",
+    "coffeescript": "coffee",
+    "scala": "scala",
+    "swift": "swift",
+    "julia": "julia",
+    "crystal": "crystal",
+    "ocaml": "ocaml",
+    "r": "Rscript",
+    "applescript": "osascript",
+    "clojure": "lein exec",
+    "haxe": "haxe --cwd $dirWithoutTrailingSlash --run $fileNameWithoutExt",
+    "rust": "cd $dir && rustc $fileName && $dir$fileNameWithoutExt",
+    "racket": "racket",
+    "scheme": "csi -script",
+    "ahk": "autohotkey",
+    "autoit": "autoit3",
+    "dart": "dart",
+    "pascal": "cd $dir && fpc $fileName && $dir$fileNameWithoutExt",
+    "d": "cd $dir && dmd $fileName && $dir$fileNameWithoutExt",
+    "haskell": "runghc",
+    "nim": "nim compile --verbosity:0 --hints:off --run",
+    "lisp": "sbcl --script",
+    "kit": "kitc --run",
+    "v": "v run",
+    "sass": "sass --style expanded",
+    "scss": "scss --style expanded",
+    "less": "cd $dir && lessc $fileName $fileNameWithoutExt.css",
+    "FortranFreeForm": "cd $dir && gfortran $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+    "fortran-modern": "cd $dir && gfortran $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+    "fortran_fixed-form": "cd $dir && gfortran $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+    "fortran": "cd $dir && gfortran $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+    "sml": "cd $dir && sml $fileName",
+    "mojo": "mojo run",
+    "erlang": "escript",
+    "spwn": "spwn build",
+
+"pkl": "cd $dir && pkl eval -f yaml $fileName -o $fileNameWithoutExt.yaml",
+    "gleam": "gleam run -m $fileNameWithoutExt"
+  },
+  "workbench.settings.applyToAllProfiles": [],
+  "Codegeex.EnableExtension": true,
+  "google-translate.firstLanguage": "ru",
+  "Codegeex.SidebarUI.LanguagePreference": "English",
+  "Codegeex.Privacy": true,
+
+  // Добавьте в settings.json VS Code (Ctrl+Shift+P → "Open Settings JSON")
+
+  "http.proxy": "",
+  "http.proxyStrictSSL": false,
+  "codegeex.enableProxy": false
 }
